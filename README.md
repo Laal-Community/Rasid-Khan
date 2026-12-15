@@ -19,4 +19,4 @@
 0.1.0
 
 ## مجوز
-Dari Community Restricted Use License (DCRUL) Version 1.0. این پروژه مجوز Open Source مورد تأیید OSI ندارد. متن مجوز در `LICENSE` آمده است.
+Laal Community Restricted Use License (LCRUL) Version 1.0. این پروژه مجوز Open Source مورد تأیید OSI ندارد. متن مجوز در `LICENSE` آمده است.
